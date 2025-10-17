@@ -47,8 +47,16 @@ Definition five : {n : nat | n = 5}.
   reflexivity.
 Defined.
 ```
+
 ## Naming Theorems
 Theorems should start with the function name, then an underscore, followed by a description like this:
 ```rocq
 Theorem IsValidNumber_is_always_valid ...
+```
+
+## Tactics
+Use a space between the arrow and the name to rewrite with:
+
+```rocq
+rewrite <- Z.gtb_ltb.
 ```
