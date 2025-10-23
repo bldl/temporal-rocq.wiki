@@ -25,7 +25,7 @@ x + y.
 ```
 
 ## Definitions and proofs
-"Helper" statements should use the `Lemma` keyword, while statements that stand on their own use `Theorem`.
+"Results", such as theorems and inconsistencies _about_ the spec use `Theorem`; everything else uses `Lemma`. `Theorem`s are advertised in the README
 Lemmas or theorems always start with `Proof.`, and the proof is indented.
 
 Obligations omit the `Proof.`.
